@@ -1,0 +1,10 @@
+{
+  "euro.zip": [
+    "https://zenodo.org/records/7711810/files/EuroSAT_RGB.zip?download=1",
+    "b4f5b234ecb7d7ff9c6cddb046543b4717c53fd6e9815be6c0e80cc614f51b90"
+  ],
+  "resnet.onnx": [
+    "https://media.githubusercontent.com/media/onnx/models/main/validated/vision/classification/resnet/model/resnet18-v1-7.onnx",
+    "4e8f8653e7a2222b3904cc3fe8e304cd8b339ce1d05fd24688162f86fb6df52c"
+  ]
+}
